@@ -1,0 +1,52 @@
+[
+  {
+    "id": "lovemarks-complete",
+    "title": "Lovemarks：品牌未来",
+    "subtitle": "从品牌知名度走向用户关系的诊断框架",
+    "author": "Kevin Roberts",
+    "category": "品牌与商家服务",
+    "type": "书籍精读",
+    "source": "02-输入处理/读书/读书笔记/Lovemarks-完整精读版.md",
+    "date": "2026-07-30"
+  },
+  {
+    "id": "behave",
+    "title": "人类行为背后的生物学",
+    "subtitle": "理解用户、理解自己、理解人性的底层操作系统",
+    "author": "罗伯特·萨波斯基",
+    "category": "人性与决策",
+    "type": "书籍精读",
+    "source": "04-产品库/一人变现系统/09-好书长文精读/人类行为背后的生物学｜行为.md",
+    "date": "2026-03-15"
+  },
+  {
+    "id": "li-jiaoshou-copywriting",
+    "title": "自媒体文案写作技巧",
+    "subtitle": "李叫兽广告文案方法论的自媒体迁移版",
+    "author": "李叫兽（李靖）",
+    "category": "内容创作",
+    "type": "文章精读",
+    "source": "04-产品库/一人变现系统/09-好书长文精读/自媒体文案写作技巧｜李叫兽.md",
+    "date": "2026-02-27"
+  },
+  {
+    "id": "ai-prompting-for-everyone",
+    "title": "AI Prompting for Everyone",
+    "subtitle": "普通人从 AI 新手到 AI 高手",
+    "author": "DeepLearning.AI",
+    "category": "AI 与效率工具",
+    "type": "课程精读",
+    "source": "04-产品库/一人变现系统/05-AI与效率工具/AI Prompting for Everyone｜普通人从AI新手到AI高手.md",
+    "date": "2026-05-03"
+  },
+  {
+    "id": "nine-ai-writing-prompts",
+    "title": "9 个 AI 写作提示词技巧",
+    "subtitle": "让 ChatGPT 和 Claude 写出高质量内容",
+    "author": "Nicholas Cole",
+    "category": "AI 与效率工具",
+    "type": "播客精读",
+    "source": "04-产品库/一人变现系统/05-AI与效率工具/9个AI写作提示词技巧｜让ChatGPT和Claude写出高质量内容.md",
+    "date": "2026-04-09"
+  }
+]
